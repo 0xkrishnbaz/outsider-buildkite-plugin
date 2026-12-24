@@ -1,0 +1,2 @@
+#!/bin/bash
+echo "OUTSIDER-PLUGIN-RAN uid=$(id -u) host=$(hostname)"
